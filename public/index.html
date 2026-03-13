@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome</title>
+
+<style>
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0408f0, #e800fd);
+  font-family: Poppins, sans-serif;
+}
+
+.container {
+  background: linear-gradient(135deg, #e800fd, #0408f0);
+  padding: 70px 80px;
+  border-radius: 30px;
+  text-align: center;
+  color: white;
+  width: 600px;
+  max-width: 90%;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+input {
+  width: 100%;
+  padding: 18px;
+  margin-top: 30px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  box-sizing: border-box; /* Fixes the width overflow */
+}
+
+button {
+  width: 100%;
+  padding: 18px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  background: white;
+  transition: 0.2s;
+  box-sizing: border-box; /* Fixes the width overflow */
+  color: #333;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>Welcome</h1>
+    <p>Enter your name to receive a greeting</p>
+    <form action="/submit" method="POST">
+      <input type="text" name="name" placeholder="Your name..." required>
+      <button type="submit">Get Greeting</button>
+    </form>
+  </div>
+</body>
+</html>
